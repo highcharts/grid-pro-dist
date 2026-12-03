@@ -1,6 +1,6 @@
 {
   "name": "@highcharts/grid-pro",
-  "description": "JavaScript data grid from Highcharts with editing, validation, sparklines and events. Fast, accessible table with sorting, filtering and row virtualization.",
+  "description": "JavaScript data grid from Highcharts with editing, validation, sparklines and events. Fast, accessible table with sorting, filtering and row/column virtualization.",
   "homepage": "https://www.highcharts.com/products/grid/",
   "version": "3.2.0",
   "author": "Highsoft AS <support@highcharts.com> (http://www.highcharts.com/about)",
